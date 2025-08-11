@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Port Said Youth Initiative</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <nav class="nav-container">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="assets/logo.jpg" alt="PortSaid Youth Initiative">
+                    <div class="name">
+                        <p>Port Said</p>
+                        <p>Youth Initiative</p>
+                    </div>
+                </a>
+            </div>
+            <ul>
+                <li class="nav-item dropdown-item">
+                    <a href="programs.html" class="nav-link">Our Programs</a>
+                    <i class="fa fa-caret-down dropdown-icon" aria-hidden="true"></i>
+                    <div class="dropdown">
+                        <ul>
+                            <li><a href="green-program.html">Let's Make Port Said Green Again</a></li>
+                            <li><a href="mun-program.html">Port Said Model United Nations (MUN)</a></li>
+                            <li><a href="internship-program.html">Summer Internship Program</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item dropdown-item">
+                    <a href="#" class="nav-link">About Us</a>
+                    <i class="fa fa-caret-down dropdown-icon" aria-hidden="true"></i>
+                    <div class="dropdown">
+                        <ul>
+                            <li><a href="mission.html">Our Mission</a></li>
+                            <li><a href="team.html">Our Team</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Building bridges to better future</h1>
+            <p class="hero-subtitle">Youth driven initiative aims to empower young people to become active leaders</p>
+            <button class="cta-button">Explore Our Programs</button>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission">
+        <div class="container">
+            <div class="mission-content">
+                <h2 class="section-title">Our Mission</h2>
+                <p class="mission-text">
+                    We are dedicated to fostering leadership, innovation, and community engagement among young people in Port Said. 
+                    Through our diverse programs and initiatives, we create opportunities for youth to develop essential skills, 
+                    build meaningful connections, and contribute positively to society. Our mission is to inspire the next generation 
+                    of leaders who will drive positive change in our community and beyond.
+                </p>
+                <button class="secondary-button">Read Our Story</button>
+            </div>
+            <div class="mission-visual">
+                <div class="mission-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-users"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/logo.jpg" alt="Port Said Youth Initiative">
+                        <div class="footer-name">
+                            <h3>Port Said Youth Initiative</h3>
+                            <p>Building bridges to better future</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link instagram" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                            <span>Follow us on Instagram</span>
+                        </a>
+                        <a href="#" class="social-link facebook" target="_blank">
+                            <i class="fab fa-facebook"></i>
+                            <span>Follow us on Facebook</span>
+                        </a>
+                        <a href="https://linktr.ee/Portsaid_Youth_Initiative" class="social-link linktree" target="_blank">
+                            <i class="fas fa-link"></i>
+                            <span>All Our Links</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Port Said Youth Initiative. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/navigation.js"></script>
+    <script src="js/home.js"></script>
+</body>
+</html>
